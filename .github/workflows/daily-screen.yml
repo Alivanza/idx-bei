@@ -27,13 +27,10 @@ jobs:
       - name: Ingest today's data
         id: ingest
         working-directory: python
-        # Don't let a failed ingest (e.g. IDX/Cloudflare blocking today's attempt) skip
-        # every step after it. daily_screen.py below works fine off whatever the most
-        # recently ingested date already is, and _ingest_dataset() already skips any
-        # date it already has -- so a day that fails here gets picked up automatically
-        # by the next run (tomorrow's cron, or a manual re-run) with no special handling.
-        # The last step below still fails the whole run red when this happens, so a
-        # failed day stays visible instead of going silently green.
+        # continue-on-error keeps the job alive so the last step can fail the run red with a
+        # clear message. The screen/post and commit steps are SKIPPED when this step fails
+        # (see their `if:`), so nothing is posted on stale data. _ingest_dataset() skips any
+        # date it already has, so the gap is picked up by the next successful run.
         continue-on-error: true
         env:
           IDX_BASE_URL: ${{ vars.IDX_BASE_URL }}
@@ -41,7 +38,11 @@ jobs:
           $HOME/.local/bin/uv run idx daily
           $HOME/.local/bin/uv run idx corporate
 
+      # Only screen/post when TODAY'S ingest succeeded (26/11/2026). Before this guard a failed
+      # ingest still ran the screen on stale data and posted it as Source=Live, which deleted and
+      # re-appended the previous trading day's Screen_Log / Daily All Tickers rows (run #70).
       - name: Run screen and post to Google Sheet
+        if: steps.ingest.outcome == 'success'
         working-directory: python
         env:
           WEBAPP_URL: ${{ secrets.WEBAPP_URL }}
@@ -49,6 +50,7 @@ jobs:
         run: $HOME/.local/bin/uv run python daily_screen.py
 
       - name: Commit new data back to the repo
+        if: steps.ingest.outcome == 'success'
         run: |
           git config user.name "idx-daily-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -59,5 +61,5 @@ jobs:
       - name: Fail the run if today's ingest didn't go through
         if: steps.ingest.outcome == 'failure'
         run: |
-          echo "::error::Today's ingest failed (see the 'Ingest today's data' step above for the real error). The screen above still ran and posted/committed against the most recent data that DID ingest successfully -- but today's row is still missing. This run is marked failed on purpose so it doesn't go unnoticed; the gap will be picked up automatically whenever ingestion next succeeds."
+          echo "::error::Today's ingest failed (see the 'Ingest today's data' step above for the real error). The screen and the post to the Sheet were SKIPPED, nothing was committed. This run is marked failed on purpose so it doesn't go unnoticed; run the day locally (run_daily.ps1) or re-run once ingestion works."
           exit 1
