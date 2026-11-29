@@ -165,9 +165,11 @@ function doPost(e) {
   // left untouched here; the next real (Source="Live") doPost will populate those normally.
   if (body.mode === "backfill") {
     var runs = body.runs || [];
-    appendToLogBulk(ss, runs);
-    return ContentService.createTextOutput("OK backfill: " + runs.length + " day(s) written to Screen_Log")
-      .setMimeType(ContentService.MimeType.TEXT);
+    var skippedLive = appendToLogBulk(ss, runs);
+    return ContentService.createTextOutput(
+      "OK backfill: " + (runs.length - skippedLive.length) + " day(s) written to Screen_Log" +
+      (skippedLive.length ? "; SKIPPED " + skippedLive.length + " day(s) that already have Source=Live rows: " + skippedLive.join(", ") : "")
+    ).setMimeType(ContentService.MimeType.TEXT);
   }
 
   // One-off (backfill_entry_day_excess.py): write EntryDayExcess into EXISTING Screen_Log rows only.
@@ -201,6 +203,20 @@ function doPost(e) {
     ).setMimeType(ContentService.MimeType.TEXT);
   }
 
+  // First-write-wins for Live posts (26/11/2026). A Live post whose last_trading_date is not
+  // strictly later than the latest date already posted as Live is refused: nothing is written
+  // to ANY tab (Shortlist, Screen_Log, All_Passers, Run_Info... all describe "the latest Live
+  // run"). This stops a stale re-run (e.g. the Action on old data, run #70 of 25/11) from
+  // deleting and re-appending an earlier day's rows. To deliberately re-run a date, lower the
+  // marker first from the editor: resetLastLiveDate("YYYY-MM-DD") with the day BEFORE it.
+  var lastLive = getLastLiveDate(ss);
+  if (lastLive && String(body.last_trading_date) <= lastLive) {
+    return ContentService.createTextOutput(
+      "SKIPPED live post: last_trading_date " + body.last_trading_date + " <= latest Live date " + lastLive +
+      " (first-write-wins). Nothing written."
+    ).setMimeType(ContentService.MimeType.TEXT);
+  }
+
   writeLatestTop8(ss, body);
   appendToLog(ss, body);
   writeAllPassers(ss, body);
@@ -212,6 +228,10 @@ function doPost(e) {
   buildLiveWatchTab(ss); // formulas only, re-pointed at today's Shortlist rows each run
   buildLiveWatchPassersTab(ss); // same idea, sourced from All_Passers instead
   buildLiveWatchAllTickersTab(ss); // same idea again, capped to the top-100-by-ADTV20 of All_Tickers
+
+  // Marker is set only after every write above succeeded, so a run that died half-way (timeout)
+  // can be retried: the marker still points at the previous day and the retry is accepted.
+  setLastLiveDate(body.last_trading_date);
 
   return ContentService.createTextOutput("OK").setMimeType(ContentService.MimeType.TEXT);
 }
@@ -378,6 +398,49 @@ function writeLatestTop8(ss, body) {
   sh.setColumnWidth(4, 200); // Name needs more room
 }
 
+// ---- First-write-wins marker for Live posts ----------------------------------------
+var LAST_LIVE_DATE_PROP = "LAST_LIVE_DATE";
+
+// Latest LastTradingDate that already has Source="Live" rows. Cached in Script Properties;
+// when the property is absent (first call after deploying this) it is derived once from
+// Screen_Log (column B = LastTradingDate, column M = Source) and then maintained by
+// setLastLiveDate(). Returns "" when there is no Live row at all.
+function getLastLiveDate(ss) {
+  var cached = PropertiesService.getScriptProperties().getProperty(LAST_LIVE_DATE_PROP);
+  if (cached) return cached;
+  var sh = ss.getSheetByName("Screen_Log");
+  if (!sh || sh.getLastRow() < 2) return "";
+  var n = sh.getLastRow() - 1;
+  var tz = Session.getScriptTimeZone();
+  var dates = sh.getRange(2, 2, n, 1).getValues();
+  var srcs = sh.getRange(2, 13, n, 1).getValues();
+  var best = "";
+  for (var i = 0; i < n; i++) {
+    if (String(srcs[i][0]) !== "Live") continue;
+    var c = dates[i][0];
+    var s = (c instanceof Date) ? Utilities.formatDate(c, tz, "yyyy-MM-dd") : String(c);
+    if (s > best) best = s;
+  }
+  return best;
+}
+
+function setLastLiveDate(dateStr) {
+  var cur = PropertiesService.getScriptProperties().getProperty(LAST_LIVE_DATE_PROP) || "";
+  var d = String(dateStr);
+  if (d > cur) PropertiesService.getScriptProperties().setProperty(LAST_LIVE_DATE_PROP, d);
+}
+
+// Editor-run helper for a DELIBERATE re-run of an already-posted Live date: pass the day before
+// it (or "" to clear the marker so it is re-derived from Screen_Log on the next post).
+// Re-posting still deletes that date's existing rows (removeExistingLogRows), so only use it
+// when the old rows are known-bad.
+function resetLastLiveDate(dateStr) {
+  var props = PropertiesService.getScriptProperties();
+  if (dateStr) props.setProperty(LAST_LIVE_DATE_PROP, String(dateStr));
+  else props.deleteProperty(LAST_LIVE_DATE_PROP);
+  Logger.log("LAST_LIVE_DATE is now: " + (dateStr || "(cleared)"));
+}
+
 // Deletes any existing Screen_Log rows for this LastTradingDate before appending fresh
 // ones, so re-running the same trading day's screen (e.g. re-triggering the GitHub
 // Actions workflow while debugging) replaces that day's block instead of duplicating it.
@@ -432,6 +495,9 @@ function appendToLog(ss, body) {
 // single setValues() call. Cost per POST call is now O(sheet size) once, not O(30 x sheet
 // size), independent of batch_size.
 function appendToLogBulk(ss, runs) {
+  // Returns the list of dates SKIPPED because they already have Source="Live" rows (a backfill
+  // never deletes or overwrites a Live row set -- 26/11/2026). Existing non-Live rows of a
+  // date in the batch are still replaced, as before.
   var sh = getOrCreateScreenLogSheet(ss);
   var isNew = sh.getLastRow() === 0;
   if (isNew) {
@@ -444,18 +510,31 @@ function appendToLogBulk(ss, runs) {
   var batchDates = {};
   runs.forEach(function (body) { batchDates[body.last_trading_date] = true; });
 
+  var liveDates = {};
   var lastRow = sh.getLastRow();
   if (lastRow >= 2) {
     var tz = Session.getScriptTimeZone();
     var values = sh.getRange(2, 2, lastRow - 1, 1).getValues(); // column B = LastTradingDate, ONE read
+    var srcVals = sh.getRange(2, 13, lastRow - 1, 1).getValues(); // column M = Source, ONE read
+    for (var j = 0; j < values.length; j++) {
+      if (String(srcVals[j][0]) !== "Live") continue;
+      var lc = values[j][0];
+      liveDates[(lc instanceof Date) ? Utilities.formatDate(lc, tz, "yyyy-MM-dd") : String(lc)] = true;
+    }
     var rowsToDelete = [];
     for (var i = 0; i < values.length; i++) {
       var cell = values[i][0];
       var cellStr = (cell instanceof Date) ? Utilities.formatDate(cell, tz, "yyyy-MM-dd") : String(cell);
-      if (batchDates[cellStr]) rowsToDelete.push(2 + i);
+      if (batchDates[cellStr] && !liveDates[cellStr]) rowsToDelete.push(2 + i);
     }
     deleteRowsBulk(sh, rowsToDelete);
   }
+
+  var skippedLive = [];
+  runs = runs.filter(function (body) {
+    if (liveDates[body.last_trading_date]) { skippedLive.push(body.last_trading_date); return false; }
+    return true;
+  });
 
   var allRows = [];
   runs.forEach(function (body) {
@@ -471,6 +550,7 @@ function appendToLogBulk(ss, runs) {
     sh.getRange(startRow, 1, allRows.length, SCREENLOG_HEADERS.length).setValues(allRows);
     formatScreenLogRows(sh, startRow, allRows.length);
   }
+  return skippedLive;
 }
 
 // Every ticker that passed all 5 filters today (not just the sector-capped shortlist) --
@@ -1094,6 +1174,13 @@ function appendDailyPrices(ss, rows, date) {
       var cell = values[i][0];
       var cellStr = (cell instanceof Date) ? Utilities.formatDate(cell, tz, "yyyy-MM-dd") : String(cell);
       if (cellStr === date) rowsToDelete.push(2 + i);
+    }
+    // First-write-wins (26/11/2026): if this date is already there with at least as many rows
+    // as the incoming post, it is a re-post (e.g. a stale Action run, run #70 of 25/11, moved the
+    // 18/11 block behind 24/11). Leave it untouched. A SHORTER existing block (the partial-day
+    // case below) is still replaced, so a half-written day can be repaired by re-posting.
+    if (rowsToDelete.length && rowsToDelete.length >= rows.length) {
+      return "skipped (date " + date + " already has " + rowsToDelete.length + " row(s) >= incoming " + rows.length + ")";
     }
     // Bulk delete, NOT one deleteRow() per row. On 16/10/2026 the per-row loop (963 calls
     // for one date on a 358k-row sheet) hit the Apps Script time limit part-way, leaving
