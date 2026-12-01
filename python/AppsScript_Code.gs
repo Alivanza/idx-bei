@@ -145,6 +145,8 @@ var SECTION_BG = "#d9e2f3";
 var BORDER_COLOR = "#cccccc";
 
 function doPost(e) {
+  // Diagnostic breadcrumb (01/12/2026): proves the request reached the script, before any parsing.
+  try { PropertiesService.getScriptProperties().setProperty("DIAG_DOPOST_ENTRY", new Date().toISOString() + " len=" + (e && e.postData ? e.postData.length : "n/a")); } catch (e0) {}
   var body;
   try {
     body = JSON.parse(e.postData.contents);
@@ -217,21 +219,43 @@ function doPost(e) {
     ).setMimeType(ContentService.MimeType.TEXT);
   }
 
-  writeLatestTop8(ss, body);
-  appendToLog(ss, body);
-  writeAllPassers(ss, body);
-  writeAllTickers(ss, body); // full universe, pass+fail -- see its own comment; live-run only
-  writeSectorBreakdown(ss, body);
-  writeNearMisses(ss, body);
-  writeMeta(ss, body);
-  buildGuideTab(ss); // static content, cheap to rebuild -- keeps it in sync with this script
-  buildLiveWatchTab(ss); // formulas only, re-pointed at today's Shortlist rows each run
-  buildLiveWatchPassersTab(ss); // same idea, sourced from All_Passers instead
-  buildLiveWatchAllTickersTab(ss); // same idea again, capped to the top-100-by-ADTV20 of All_Tickers
-
-  // Marker is set only after every write above succeeded, so a run that died half-way (timeout)
-  // can be retried: the marker still points at the previous day and the retry is accepted.
-  setLastLiveDate(body.last_trading_date);
+  // Diagnostic (01/12/2026): same steps, same order, same marker rule as before; each step is
+  // recorded in Script Property DIAG_LIVE_PROGRESS before it runs, and an exception is caught,
+  // stored in DIAG_LIVE_ERROR and returned as text (HTTP 200, starts with "ERROR") instead of
+  // a bare failure. A failed step still does NOT advance the marker.
+  var step = "start";
+  var props = PropertiesService.getScriptProperties();
+  var steps = [
+    ["writeLatestTop8", function () { writeLatestTop8(ss, body); }],
+    ["appendToLog", function () { appendToLog(ss, body); }],
+    ["writeAllPassers", function () { writeAllPassers(ss, body); }],
+    ["writeAllTickers", function () { writeAllTickers(ss, body); }], // full universe, pass+fail -- see its own comment; live-run only
+    ["writeSectorBreakdown", function () { writeSectorBreakdown(ss, body); }],
+    ["writeNearMisses", function () { writeNearMisses(ss, body); }],
+    ["writeMeta", function () { writeMeta(ss, body); }],
+    ["buildGuideTab", function () { buildGuideTab(ss); }], // static content, cheap to rebuild -- keeps it in sync with this script
+    ["buildLiveWatchTab", function () { buildLiveWatchTab(ss); }], // formulas only, re-pointed at today's Shortlist rows each run
+    ["buildLiveWatchPassersTab", function () { buildLiveWatchPassersTab(ss); }], // same idea, sourced from All_Passers instead
+    ["buildLiveWatchAllTickersTab", function () { buildLiveWatchAllTickersTab(ss); }] // same idea again, capped to the top-100-by-ADTV20 of All_Tickers
+  ];
+  var t0 = new Date().getTime();
+  try {
+    for (var si = 0; si < steps.length; si++) {
+      step = steps[si][0];
+      try { props.setProperty("DIAG_LIVE_PROGRESS", body.last_trading_date + " reached " + step + " at +" + (new Date().getTime() - t0) + "ms"); } catch (e1) {}
+      steps[si][1]();
+    }
+    step = "setLastLiveDate";
+    // Marker is set only after every write above succeeded, so a run that died half-way (timeout)
+    // can be retried: the marker still points at the previous day and the retry is accepted.
+    setLastLiveDate(body.last_trading_date);
+    try { props.setProperty("DIAG_LIVE_PROGRESS", body.last_trading_date + " COMPLETED in " + (new Date().getTime() - t0) + "ms"); } catch (e2) {}
+  } catch (err) {
+    var emsg = "ERROR in live post at step '" + step + "' (last_trading_date " + body.last_trading_date + ", +" +
+      (new Date().getTime() - t0) + "ms): " + err + (err && err.stack ? "\n" + err.stack : "");
+    try { props.setProperty("DIAG_LIVE_ERROR", new Date().toISOString() + " " + emsg.slice(0, 8000)); } catch (e3) {}
+    return ContentService.createTextOutput(emsg).setMimeType(ContentService.MimeType.TEXT);
+  }
 
   return ContentService.createTextOutput("OK").setMimeType(ContentService.MimeType.TEXT);
 }

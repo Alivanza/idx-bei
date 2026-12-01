@@ -1,5 +1,5 @@
 {
-  "totalRecordsAllTypes": 1570,
+  "totalRecordsAllTypes": 1573,
   "categories": {
     "tanpaHmetd": {
       "count": 78,
@@ -8798,8 +8798,24 @@
       ]
     },
     "waran": {
-      "count": 216,
+      "count": 219,
       "data": [
+        {
+          "id": 83654,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-11-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020383954.0,
+          "JumlahSahamSetelahTindakan": 4020383954.0
+        },
+        {
+          "id": 83655,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378502775.0,
+          "JumlahSahamSetelahTindakan": 22378502775.0
+        },
         {
           "id": 83642,
           "KodeEmiten": "ISAP",
@@ -8879,6 +8895,14 @@
           "JenisTindakan": "Waran",
           "JumlahSaham": 1.0,
           "JumlahSahamSetelahTindakan": 11236752641.0
+        },
+        {
+          "id": 83653,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805267.0,
+          "JumlahSahamSetelahTindakan": 1829805267.0
         },
         {
           "id": 83603,
