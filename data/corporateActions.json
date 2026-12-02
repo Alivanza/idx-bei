@@ -1,5 +1,5 @@
 {
-  "totalRecordsAllTypes": 1573,
+  "totalRecordsAllTypes": 1579,
   "categories": {
     "tanpaHmetd": {
       "count": 78,
@@ -631,8 +631,16 @@
       ]
     },
     "hmetd": {
-      "count": 242,
+      "count": 243,
       "data": [
+        {
+          "id": 83658,
+          "KodeEmiten": "BMAS",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 510407.0,
+          "JumlahSahamSetelahTindakan": 17922146087.0
+        },
         {
           "id": 83649,
           "KodeEmiten": "MGLV",
@@ -8798,8 +8806,32 @@
       ]
     },
     "waran": {
-      "count": 219,
+      "count": 224,
       "data": [
+        {
+          "id": 83659,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411221064.0,
+          "JumlahSahamSetelahTindakan": 3411221064.0
+        },
+        {
+          "id": 83661,
+          "KodeEmiten": "CYBR",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13488414944.0,
+          "JumlahSahamSetelahTindakan": 13488414944.0
+        },
+        {
+          "id": 83662,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378505709.0,
+          "JumlahSahamSetelahTindakan": 22378505709.0
+        },
         {
           "id": 83654,
           "KodeEmiten": "ISAP",
@@ -8815,6 +8847,22 @@
           "JenisTindakan": "Waran",
           "JumlahSaham": 22378502775.0,
           "JumlahSahamSetelahTindakan": 22378502775.0
+        },
+        {
+          "id": 83657,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805331.0,
+          "JumlahSahamSetelahTindakan": 1829805331.0
+        },
+        {
+          "id": 83660,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812609637.0,
+          "JumlahSahamSetelahTindakan": 3812609637.0
         },
         {
           "id": 83642,
