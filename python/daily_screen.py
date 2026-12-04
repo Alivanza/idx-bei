@@ -715,9 +715,16 @@ def post_daily_prices(cfg, date):
     with urllib.request.urlopen(req, timeout=330) as resp:
         status, text = resp.status, resp.read().decode("utf-8")
     print(f"post_daily_prices ({date}): HTTP {status} {text.strip()}")
+    return text
 
 
 def main():
+    """Exit codes (03/12/2026; so Task Scheduler / run_daily_v2.ps1 can tell outcomes apart):
+    0 = live post OK and prices post OK; 1 = live post failed or Apps Script replied ERROR /
+    something unexpected; 2 = live post refused as SKIPPED (first-write-wins: the date is not newer
+    than the latest Live date -- expected on an IDX holiday, a missed ingest on a trading day);
+    3 = live post OK but the Daily All Tickers prices post failed. The prices post is still
+    attempted after a SKIPPED live post (it is idempotent), so a re-run can repair a missing day."""
     cfg = load_config()
     payload = build_payload(cfg)
     print(json.dumps(payload, indent=2, default=str))
@@ -731,13 +738,34 @@ def main():
         print("Error posting to sheet:", repr(e))
         sys.exit(1)
 
-    # Keep "Daily All Tickers" current going forward. Non-fatal on its own: the main screen
-    # payload above already posted successfully by this point, so a problem here (e.g. a
-    # transient Apps Script timeout) shouldn't turn an otherwise-successful run red.
+    reply = (body or "").lstrip()
+    code = 0
+    if reply.startswith("ERROR"):
+        print("RESULT: FAILED -- Apps Script reported an error (message above). The marker was not "
+              "advanced, so a re-run of the same date is accepted.")
+        sys.exit(1)
+    elif reply.startswith("SKIPPED"):
+        print("RESULT: SKIPPED -- Apps Script refused this post (first-write-wins). Expected on an IDX "
+              "holiday; on a trading day it means the ingest did not bring in a newer date.")
+        code = 2
+    elif not reply.startswith("OK"):
+        print("RESULT: FAILED -- unexpected reply from Apps Script (not OK / SKIPPED / ERROR).")
+        sys.exit(1)
+
+    # Keep "Daily All Tickers" current going forward. Done even after a SKIPPED live post (the prices
+    # post is idempotent), so re-running after a failed prices post still repairs it.
     try:
-        post_daily_prices(cfg, payload["last_trading_date"])
+        prices_reply = post_daily_prices(cfg, payload["last_trading_date"])
+        if prices_reply is None or not prices_reply.lstrip().startswith("OK"):
+            print("RESULT: prices post did not confirm (reply above).")
+            code = 3
     except Exception as e:
-        print("Error posting daily prices to Daily All Tickers (non-fatal):", repr(e))
+        print("Error posting daily prices to Daily All Tickers:", repr(e))
+        code = 3
+
+    if code == 0:
+        print("RESULT: OK")
+    sys.exit(code)
 
 
 if __name__ == "__main__":

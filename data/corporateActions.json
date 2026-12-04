@@ -1,5 +1,5 @@
 {
-  "totalRecordsAllTypes": 1579,
+  "totalRecordsAllTypes": 1584,
   "categories": {
     "tanpaHmetd": {
       "count": 78,
@@ -8806,8 +8806,32 @@
       ]
     },
     "waran": {
-      "count": 224,
+      "count": 229,
       "data": [
+        {
+          "id": 83665,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-12-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020384660.0,
+          "JumlahSahamSetelahTindakan": 4020384660.0
+        },
+        {
+          "id": 83663,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411221164.0,
+          "JumlahSahamSetelahTindakan": 3411221164.0
+        },
+        {
+          "id": 83667,
+          "KodeEmiten": "CYBR",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13488416744.0,
+          "JumlahSahamSetelahTindakan": 13488416744.0
+        },
         {
           "id": 83659,
           "KodeEmiten": "MGNA",
@@ -8855,6 +8879,22 @@
           "JenisTindakan": "Waran",
           "JumlahSaham": 1829805331.0,
           "JumlahSahamSetelahTindakan": 1829805331.0
+        },
+        {
+          "id": 83664,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805332.0,
+          "JumlahSahamSetelahTindakan": 1829805332.0
+        },
+        {
+          "id": 83666,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812609727.0,
+          "JumlahSahamSetelahTindakan": 3812609727.0
         },
         {
           "id": 83660,
