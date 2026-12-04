@@ -12,12 +12,23 @@
 #              3 = live post OK but the Daily All Tickers prices post failed
 #              4 = corporate-actions scrape still degraded after retries; screen NOT run
 #              5 = the ingest step or corporate step could not be started at all
+#              6 = RUN WINDOW GUARD: started on a weekday between 08:45 and 16:30 Jakarta time; nothing was run
+#
+# Run-window guard (added 04/12/2026): a Live post only counts for the paper test if it is made after the
+# day's data is final and before the next trading session opens. On Monday-Friday, 08:45-16:30 Jakarta time
+# is outside that window (before 16:30 the day's data is not final; after 08:45 the previous day's D+1 open
+# may already have printed). Saturday, Sunday and all other hours are allowed (the Friday signal is valid
+# until Monday 08:45). Use -Force to override, e.g. for a deliberate manual run. IDX holidays are not modelled.
 #
 # Test without touching any data:   -Simulate "ingestExit,corporateExit,screenExit,corporateCategories"
 #   e.g.  powershell -NoProfile -ExecutionPolicy Bypass -File .\run_daily_v2.ps1 -Simulate "0,0,0,15"
+# Test only the guard (runs nothing, writes nothing; exit 0 = allowed, 6 = blocked):
+#   e.g.  powershell -NoProfile -ExecutionPolicy Bypass -File .\run_daily_v2.ps1 -SimulateNow "2026-12-07 10:00"
 
 param(
-    [string]$Simulate = ""
+    [string]$Simulate = "",
+    [string]$SimulateNow = "",
+    [switch]$Force
 )
 
 # Design choice (flip to $false to post even when the corporate scrape is degraded):
@@ -43,6 +54,74 @@ if ($Simulate -ne "") {
         exit 5
     }
     Write-Host "*** SIMULATION MODE: no commands will be run: $Simulate ***"
+}
+
+# ---- run-window guard -----------------------------------------------------------------------
+$WindowBlockStart = New-TimeSpan -Hours 8 -Minutes 45     # 08:45 Jakarta, weekdays
+$WindowBlockEnd = New-TimeSpan -Hours 16 -Minutes 30      # 16:30 Jakarta, weekdays
+$inv = [System.Globalization.CultureInfo]::InvariantCulture
+
+function Get-JakartaNow {
+    try {
+        $tz = [System.TimeZoneInfo]::FindSystemTimeZoneById("SE Asia Standard Time")
+        return [System.TimeZoneInfo]::ConvertTimeFromUtc([DateTime]::UtcNow, $tz)
+    }
+    catch {
+        return (Get-Date)
+    }
+}
+
+function Test-RunWindowBlocked([datetime]$Now) {
+    if ($Now.DayOfWeek -eq [System.DayOfWeek]::Saturday -or $Now.DayOfWeek -eq [System.DayOfWeek]::Sunday) { return $false }
+    $t = $Now.TimeOfDay
+    if ($t -ge $WindowBlockStart -and $t -lt $WindowBlockEnd) { return $true }
+    return $false
+}
+
+$guardNow = $null
+$guardTest = $false
+if ($SimulateNow -ne "") {
+    try {
+        $guardNow = [datetime]::ParseExact($SimulateNow, "yyyy-MM-dd HH:mm", $inv)
+    }
+    catch {
+        Write-Host "ERROR: -SimulateNow needs 'yyyy-MM-dd HH:mm' (Jakarta time), e.g. 2026-12-07 10:00"
+        Stop-Transcript | Out-Null
+        exit 5
+    }
+    $guardTest = $true
+}
+elseif ($null -eq $sim) {
+    $guardNow = Get-JakartaNow
+}
+
+if ($null -ne $guardNow) {
+    $guardBlocked = Test-RunWindowBlocked $guardNow
+    $guardStamp = $guardNow.ToString("yyyy-MM-dd HH:mm", $inv) + " " + $guardNow.DayOfWeek
+    if ($guardTest) {
+        $verdict = "ALLOWED"
+        if ($guardBlocked) { $verdict = "BLOCKED" }
+        Write-Host ("GUARD TEST: {0} Jakarta -> {1}. Nothing was run and no status file was written." -f $guardStamp, $verdict)
+        Stop-Transcript | Out-Null
+        if ($guardBlocked) { exit 6 }
+        exit 0
+    }
+    if ($guardBlocked -and $Force) {
+        Write-Host ("*** -Force: run-window guard overridden ({0} Jakarta is inside the weekday 08:45-16:30 block) ***" -f $guardStamp)
+    }
+    elseif ($guardBlocked) {
+        $nowTxt = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+        $detail = "now=$guardStamp Jakarta, blocked window 08:45-16:30 Mon-Fri; no step was run; use -Force to override"
+        Write-Host ""
+        Write-Host ("RUN OUTCOME: OUTSIDE_RUN_WINDOW (exit 6) -- {0}" -f $detail)
+        Set-Content -Path $statusFile -Value @("time:     $nowTxt", "outcome:  OUTSIDE_RUN_WINDOW", "exit:     6", "detail:   $detail", "log:      $logFile") -Encoding ASCII
+        if (-not (Test-Path $historyFile)) {
+            Add-Content -Path $historyFile -Value "time,outcome,exit,ingest_exit,corporate_exit,corporate_categories,screen_exit,ingest_failed,simulated" -Encoding ASCII
+        }
+        Add-Content -Path $historyFile -Value ("{0},OUTSIDE_RUN_WINDOW,6,-1,-1,-1,-1,,no" -f $nowTxt) -Encoding ASCII
+        Stop-Transcript | Out-Null
+        exit 6
+    }
 }
 
 $script:StepOutput = @()
