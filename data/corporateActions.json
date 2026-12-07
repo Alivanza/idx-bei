@@ -1,5 +1,5 @@
 {
-  "totalRecordsAllTypes": 1355,
+  "totalRecordsAllTypes": 1595,
   "categories": {
     "tanpaHmetd": {
       "count": 78,
@@ -631,8 +631,32 @@
       ]
     },
     "hmetd": {
-      "count": 243,
+      "count": 246,
       "data": [
+        {
+          "id": 83674,
+          "KodeEmiten": "BMAS",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 829900.0,
+          "JumlahSahamSetelahTindakan": 20495576562.0
+        },
+        {
+          "id": 83673,
+          "KodeEmiten": "BMAS",
+          "TanggalPencatatan": "2026-12-04T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 2572268653.0,
+          "JumlahSahamSetelahTindakan": 20494746662.0
+        },
+        {
+          "id": 83672,
+          "KodeEmiten": "BMAS",
+          "TanggalPencatatan": "2026-12-03T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 331922.0,
+          "JumlahSahamSetelahTindakan": 17922478009.0
+        },
         {
           "id": 83658,
           "KodeEmiten": "BMAS",
@@ -1098,20 +1122,20 @@
           "JumlahSahamSetelahTindakan": 1400000000.0
         },
         {
-          "id": 15224,
-          "KodeEmiten": "BBSI",
-          "TanggalPencatatan": "2022-12-28T00:00:00",
-          "JenisTindakan": "HMETD",
-          "JumlahSaham": 20973918.0,
-          "JumlahSahamSetelahTindakan": 3641650791.0
-        },
-        {
           "id": 15187,
           "KodeEmiten": "SMGR",
           "TanggalPencatatan": "2022-12-28T00:00:00",
           "JenisTindakan": "HMETD",
           "JumlahSaham": 52203740.0,
           "JumlahSahamSetelahTindakan": 6751540089.0
+        },
+        {
+          "id": 15224,
+          "KodeEmiten": "BBSI",
+          "TanggalPencatatan": "2022-12-28T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 20973918.0,
+          "JumlahSahamSetelahTindakan": 3641650791.0
         },
         {
           "id": 15160,
@@ -1874,6 +1898,14 @@
           "JumlahSahamSetelahTindakan": 292517508.0
         },
         {
+          "id": 4319,
+          "KodeEmiten": "PNBN",
+          "TanggalPencatatan": "1999-07-05T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 1210406221.0,
+          "JumlahSahamSetelahTindakan": 2918451938.0
+        },
+        {
           "id": 5752,
           "KodeEmiten": "PNIN",
           "TanggalPencatatan": "1999-07-05T00:00:00",
@@ -1888,14 +1920,6 @@
           "JenisTindakan": "HMETD",
           "JumlahSaham": 16277500296.0,
           "JumlahSahamSetelahTindakan": 25637062965.0
-        },
-        {
-          "id": 4319,
-          "KodeEmiten": "PNBN",
-          "TanggalPencatatan": "1999-07-05T00:00:00",
-          "JenisTindakan": "HMETD",
-          "JumlahSaham": 1210406221.0,
-          "JumlahSahamSetelahTindakan": 2918451938.0
         },
         {
           "id": 5123,
@@ -1938,6 +1962,14 @@
           "JumlahSahamSetelahTindakan": 4521527860.0
         },
         {
+          "id": 5750,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1998-07-13T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 205996290.0,
+          "JumlahSahamSetelahTindakan": 1450605299.0
+        },
+        {
           "id": 4586,
           "KodeEmiten": "PNLF",
           "TanggalPencatatan": "1998-07-13T00:00:00",
@@ -1952,14 +1984,6 @@
           "JenisTindakan": "HMETD",
           "JumlahSaham": 702105395.0,
           "JumlahSahamSetelahTindakan": 1580281331.0
-        },
-        {
-          "id": 5750,
-          "KodeEmiten": "PNIN",
-          "TanggalPencatatan": "1998-07-13T00:00:00",
-          "JenisTindakan": "HMETD",
-          "JumlahSaham": 205996290.0,
-          "JumlahSahamSetelahTindakan": 1450605299.0
         },
         {
           "id": 5803,
@@ -2506,20 +2530,20 @@
           "JumlahSahamSetelahTindakan": 80010000.0
         },
         {
-          "id": 5880,
-          "KodeEmiten": "HERO",
-          "TanggalPencatatan": "1992-09-10T00:00:00",
-          "JenisTindakan": "HMETD",
-          "JumlahSaham": 29412500.0,
-          "JumlahSahamSetelahTindakan": 51825000.0
-        },
-        {
           "id": 5437,
           "KodeEmiten": "DILD",
           "TanggalPencatatan": "1992-09-10T00:00:00",
           "JenisTindakan": "HMETD",
           "JumlahSaham": 121418000.0,
           "JumlahSahamSetelahTindakan": 162418000.0
+        },
+        {
+          "id": 5880,
+          "KodeEmiten": "HERO",
+          "TanggalPencatatan": "1992-09-10T00:00:00",
+          "JenisTindakan": "HMETD",
+          "JumlahSaham": 29412500.0,
+          "JumlahSahamSetelahTindakan": 51825000.0
         },
         {
           "id": 5507,
@@ -3927,20 +3951,20 @@
           "JumlahSahamSetelahTindakan": 240000000.0
         },
         {
-          "id": 5448,
-          "KodeEmiten": "DART",
-          "TanggalPencatatan": "1997-07-28T00:00:00",
-          "JenisTindakan": "Stock Split",
-          "JumlahSaham": 275000000.0,
-          "JumlahSahamSetelahTindakan": 550000000.0
-        },
-        {
           "id": 5201,
           "KodeEmiten": "TFCO",
           "TanggalPencatatan": "1997-07-28T00:00:00",
           "JenisTindakan": "Stock Split",
           "JumlahSaham": 9905000.0,
           "JumlahSahamSetelahTindakan": 12880000.0
+        },
+        {
+          "id": 5448,
+          "KodeEmiten": "DART",
+          "TanggalPencatatan": "1997-07-28T00:00:00",
+          "JenisTindakan": "Stock Split",
+          "JumlahSaham": 275000000.0,
+          "JumlahSahamSetelahTindakan": 550000000.0
         },
         {
           "id": 5412,
@@ -3975,20 +3999,20 @@
           "JumlahSahamSetelahTindakan": 577273624.0
         },
         {
-          "id": 5455,
-          "KodeEmiten": "DUTI",
-          "TanggalPencatatan": "1997-02-24T00:00:00",
-          "JenisTindakan": "Stock Split",
-          "JumlahSaham": 346875000.0,
-          "JumlahSahamSetelahTindakan": 693750000.0
-        },
-        {
           "id": 4964,
           "KodeEmiten": "KIAS",
           "TanggalPencatatan": "1997-02-24T00:00:00",
           "JenisTindakan": "Stock Split",
           "JumlahSaham": 85000000.0,
           "JumlahSahamSetelahTindakan": 170000000.0
+        },
+        {
+          "id": 5455,
+          "KodeEmiten": "DUTI",
+          "TanggalPencatatan": "1997-02-24T00:00:00",
+          "JenisTindakan": "Stock Split",
+          "JumlahSaham": 346875000.0,
+          "JumlahSahamSetelahTindakan": 693750000.0
         },
         {
           "id": 4926,
@@ -4007,14 +4031,6 @@
           "JumlahSahamSetelahTindakan": 944165740.0
         },
         {
-          "id": 4585,
-          "KodeEmiten": "PNLF",
-          "TanggalPencatatan": "1996-12-16T00:00:00",
-          "JenisTindakan": "Stock Split",
-          "JumlahSaham": 73999228.0,
-          "JumlahSahamSetelahTindakan": 147204792.0
-        },
-        {
           "id": 5682,
           "KodeEmiten": "ABDA",
           "TanggalPencatatan": "1996-12-16T00:00:00",
@@ -4023,12 +4039,12 @@
           "JumlahSahamSetelahTindakan": 35073600.0
         },
         {
-          "id": 5621,
-          "KodeEmiten": "LPBN",
-          "TanggalPencatatan": "1996-12-09T00:00:00",
+          "id": 4585,
+          "KodeEmiten": "PNLF",
+          "TanggalPencatatan": "1996-12-16T00:00:00",
           "JenisTindakan": "Stock Split",
-          "JumlahSaham": 428490000.0,
-          "JumlahSahamSetelahTindakan": 856980000.0
+          "JumlahSaham": 73999228.0,
+          "JumlahSahamSetelahTindakan": 147204792.0
         },
         {
           "id": 5089,
@@ -4037,6 +4053,14 @@
           "JenisTindakan": "Stock Split",
           "JumlahSaham": 156264363.0,
           "JumlahSahamSetelahTindakan": 657914047.0
+        },
+        {
+          "id": 5621,
+          "KodeEmiten": "LPBN",
+          "TanggalPencatatan": "1996-12-09T00:00:00",
+          "JenisTindakan": "Stock Split",
+          "JumlahSaham": 428490000.0,
+          "JumlahSahamSetelahTindakan": 856980000.0
         },
         {
           "id": 4934,
@@ -5540,20 +5564,20 @@
           "JumlahSahamSetelahTindakan": 5800000000.0
         },
         {
-          "id": 48113,
-          "KodeEmiten": "CDIA",
-          "TanggalPencatatan": "2025-07-09T00:00:00",
-          "JenisTindakan": "IPO",
-          "JumlahSaham": 124829374700.0,
-          "JumlahSahamSetelahTindakan": 124829374700.0
-        },
-        {
           "id": 48553,
           "KodeEmiten": "COIN",
           "TanggalPencatatan": "2025-07-09T00:00:00",
           "JenisTindakan": "IPO",
           "JumlahSaham": 14705882400.0,
           "JumlahSahamSetelahTindakan": 14705882400.0
+        },
+        {
+          "id": 48113,
+          "KodeEmiten": "CDIA",
+          "TanggalPencatatan": "2025-07-09T00:00:00",
+          "JenisTindakan": "IPO",
+          "JumlahSaham": 124829374700.0,
+          "JumlahSahamSetelahTindakan": 124829374700.0
         },
         {
           "id": 48095,
@@ -8292,20 +8316,20 @@
           "JumlahSahamSetelahTindakan": 9000000.0
         },
         {
-          "id": 5499,
-          "KodeEmiten": "PTRA",
-          "TanggalPencatatan": "1994-03-28T00:00:00",
-          "JenisTindakan": "IPO",
-          "JumlahSaham": 90000000.0,
-          "JumlahSahamSetelahTindakan": 90000000.0
-        },
-        {
           "id": 5766,
           "KodeEmiten": "LPPS",
           "TanggalPencatatan": "1994-03-28T00:00:00",
           "JenisTindakan": "IPO",
           "JumlahSaham": 13500000.0,
           "JumlahSahamSetelahTindakan": 13500000.0
+        },
+        {
+          "id": 5499,
+          "KodeEmiten": "PTRA",
+          "TanggalPencatatan": "1994-03-28T00:00:00",
+          "JenisTindakan": "IPO",
+          "JumlahSaham": 90000000.0,
+          "JumlahSahamSetelahTindakan": 90000000.0
         },
         {
           "id": 5205,
@@ -8460,20 +8484,20 @@
           "JumlahSahamSetelahTindakan": 3500000.0
         },
         {
-          "id": 4144,
-          "KodeEmiten": "CFIN",
-          "TanggalPencatatan": "1990-08-27T00:00:00",
-          "JenisTindakan": "IPO",
-          "JumlahSaham": 1500000.0,
-          "JumlahSahamSetelahTindakan": 1500000.0
-        },
-        {
           "id": 5346,
           "KodeEmiten": "GGRM",
           "TanggalPencatatan": "1990-08-27T00:00:00",
           "JenisTindakan": "IPO",
           "JumlahSaham": 57807800.0,
           "JumlahSahamSetelahTindakan": 57807800.0
+        },
+        {
+          "id": 4144,
+          "KodeEmiten": "CFIN",
+          "TanggalPencatatan": "1990-08-27T00:00:00",
+          "JenisTindakan": "IPO",
+          "JumlahSaham": 1500000.0,
+          "JumlahSahamSetelahTindakan": 1500000.0
         },
         {
           "id": 6147,
@@ -8564,20 +8588,20 @@
           "JumlahSahamSetelahTindakan": 85000000.0
         },
         {
-          "id": 5914,
-          "KodeEmiten": "SHID",
-          "TanggalPencatatan": "1990-05-08T00:00:00",
-          "JenisTindakan": "IPO",
-          "JumlahSaham": 11000000.0,
-          "JumlahSahamSetelahTindakan": 11000000.0
-        },
-        {
           "id": 5442,
           "KodeEmiten": "DART",
           "TanggalPencatatan": "1990-05-08T00:00:00",
           "JenisTindakan": "IPO",
           "JumlahSaham": 10000000.0,
           "JumlahSahamSetelahTindakan": 10000000.0
+        },
+        {
+          "id": 5914,
+          "KodeEmiten": "SHID",
+          "TanggalPencatatan": "1990-05-08T00:00:00",
+          "JenisTindakan": "IPO",
+          "JumlahSaham": 11000000.0,
+          "JumlahSahamSetelahTindakan": 11000000.0
         },
         {
           "id": 4989,
@@ -8716,20 +8740,20 @@
           "JumlahSahamSetelahTindakan": 900000.0
         },
         {
-          "id": 5101,
-          "KodeEmiten": "UNTX",
-          "TanggalPencatatan": "1989-06-16T00:00:00",
-          "JenisTindakan": "IPO",
-          "JumlahSaham": 733500.0,
-          "JumlahSahamSetelahTindakan": 733500.0
-        },
-        {
           "id": 5296,
           "KodeEmiten": "PROD",
           "TanggalPencatatan": "1989-06-16T00:00:00",
           "JenisTindakan": "IPO",
           "JumlahSaham": 221000.0,
           "JumlahSahamSetelahTindakan": 221000.0
+        },
+        {
+          "id": 5101,
+          "KodeEmiten": "UNTX",
+          "TanggalPencatatan": "1989-06-16T00:00:00",
+          "JenisTindakan": "IPO",
+          "JumlahSaham": 733500.0,
+          "JumlahSahamSetelahTindakan": 733500.0
         },
         {
           "id": 5215,
@@ -8806,8 +8830,1905 @@
       ]
     },
     "waran": {
-      "count": 0,
-      "data": []
+      "count": 237,
+      "data": [
+        {
+          "id": 83676,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805348.0,
+          "JumlahSahamSetelahTindakan": 1829805348.0
+        },
+        {
+          "id": 83677,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378506320.0,
+          "JumlahSahamSetelahTindakan": 22378506320.0
+        },
+        {
+          "id": 83678,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020384719.0,
+          "JumlahSahamSetelahTindakan": 4020384719.0
+        },
+        {
+          "id": 83669,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-12-04T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020384715.0,
+          "JumlahSahamSetelahTindakan": 4020384715.0
+        },
+        {
+          "id": 83670,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-12-04T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411231164.0,
+          "JumlahSahamSetelahTindakan": 3411231164.0
+        },
+        {
+          "id": 83675,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-12-04T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812611684.0,
+          "JumlahSahamSetelahTindakan": 3812611684.0
+        },
+        {
+          "id": 83671,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-12-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805336.0,
+          "JumlahSahamSetelahTindakan": 1829805336.0
+        },
+        {
+          "id": 83665,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-12-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020384660.0,
+          "JumlahSahamSetelahTindakan": 4020384660.0
+        },
+        {
+          "id": 83667,
+          "KodeEmiten": "CYBR",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13488416744.0,
+          "JumlahSahamSetelahTindakan": 13488416744.0
+        },
+        {
+          "id": 83668,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812611627.0,
+          "JumlahSahamSetelahTindakan": 3812611627.0
+        },
+        {
+          "id": 83663,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-12-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411221164.0,
+          "JumlahSahamSetelahTindakan": 3411221164.0
+        },
+        {
+          "id": 83661,
+          "KodeEmiten": "CYBR",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13488414944.0,
+          "JumlahSahamSetelahTindakan": 13488414944.0
+        },
+        {
+          "id": 83662,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378505709.0,
+          "JumlahSahamSetelahTindakan": 22378505709.0
+        },
+        {
+          "id": 83659,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-12-01T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411221064.0,
+          "JumlahSahamSetelahTindakan": 3411221064.0
+        },
+        {
+          "id": 83654,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-11-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020383954.0,
+          "JumlahSahamSetelahTindakan": 4020383954.0
+        },
+        {
+          "id": 83655,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378502775.0,
+          "JumlahSahamSetelahTindakan": 22378502775.0
+        },
+        {
+          "id": 83657,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805331.0,
+          "JumlahSahamSetelahTindakan": 1829805331.0
+        },
+        {
+          "id": 83664,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805332.0,
+          "JumlahSahamSetelahTindakan": 1829805332.0
+        },
+        {
+          "id": 83660,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812609637.0,
+          "JumlahSahamSetelahTindakan": 3812609637.0
+        },
+        {
+          "id": 83666,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812609727.0,
+          "JumlahSahamSetelahTindakan": 3812609727.0
+        },
+        {
+          "id": 83642,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-11-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4020383881.0,
+          "JumlahSahamSetelahTindakan": 4020383881.0
+        },
+        {
+          "id": 83644,
+          "KodeEmiten": "PYFA",
+          "TanggalPencatatan": "2026-11-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 11236752659.0,
+          "JumlahSahamSetelahTindakan": 11236752659.0
+        },
+        {
+          "id": 83646,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-11-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378501007.0,
+          "JumlahSahamSetelahTindakan": 22378501007.0
+        },
+        {
+          "id": 83651,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-11-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3411200564.0,
+          "JumlahSahamSetelahTindakan": 3411200564.0
+        },
+        {
+          "id": 83652,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812608836.0,
+          "JumlahSahamSetelahTindakan": 3812608836.0
+        },
+        {
+          "id": 83618,
+          "KodeEmiten": "MGNA",
+          "TanggalPencatatan": "2026-11-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 7900.0,
+          "JumlahSahamSetelahTindakan": 3411195464.0
+        },
+        {
+          "id": 83621,
+          "KodeEmiten": "ISAP",
+          "TanggalPencatatan": "2026-11-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 201.0,
+          "JumlahSahamSetelahTindakan": 4020383879.0
+        },
+        {
+          "id": 83610,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-11-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1261.0,
+          "JumlahSahamSetelahTindakan": 22378499865.0
+        },
+        {
+          "id": 83612,
+          "KodeEmiten": "CYBR",
+          "TanggalPencatatan": "2026-11-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1400.0,
+          "JumlahSahamSetelahTindakan": 13488413844.0
+        },
+        {
+          "id": 83614,
+          "KodeEmiten": "PYFA",
+          "TanggalPencatatan": "2026-11-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1.0,
+          "JumlahSahamSetelahTindakan": 11236752641.0
+        },
+        {
+          "id": 83603,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-11-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2.0,
+          "JumlahSahamSetelahTindakan": 3812608835.0
+        },
+        {
+          "id": 83608,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1.0,
+          "JumlahSahamSetelahTindakan": 1829805257.0
+        },
+        {
+          "id": 83653,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805267.0,
+          "JumlahSahamSetelahTindakan": 1829805267.0
+        },
+        {
+          "id": 83650,
+          "KodeEmiten": "CSIS",
+          "TanggalPencatatan": "2026-11-17T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1829805266.0,
+          "JumlahSahamSetelahTindakan": 1829805266.0
+        },
+        {
+          "id": 83622,
+          "KodeEmiten": "PJHB",
+          "TanggalPencatatan": "2026-11-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2713.0,
+          "JumlahSahamSetelahTindakan": 1921260382.0
+        },
+        {
+          "id": 83254,
+          "KodeEmiten": "KOCI",
+          "TanggalPencatatan": "2026-10-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1690299.0,
+          "JumlahSahamSetelahTindakan": 4470679376.0
+        },
+        {
+          "id": 82854,
+          "KodeEmiten": "HUMI",
+          "TanggalPencatatan": "2026-08-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 80128.0,
+          "JumlahSahamSetelahTindakan": 18063771579.0
+        },
+        {
+          "id": 83475,
+          "KodeEmiten": "ASPI",
+          "TanggalPencatatan": "2026-07-28T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1987408.0,
+          "JumlahSahamSetelahTindakan": 683810725.0
+        },
+        {
+          "id": 82629,
+          "KodeEmiten": "SLIS",
+          "TanggalPencatatan": "2026-07-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2692.0,
+          "JumlahSahamSetelahTindakan": 2463367996.0
+        },
+        {
+          "id": 82554,
+          "KodeEmiten": "GRPM",
+          "TanggalPencatatan": "2026-07-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4532895.0,
+          "JumlahSahamSetelahTindakan": 1571666469.0
+        },
+        {
+          "id": 82481,
+          "KodeEmiten": "PART",
+          "TanggalPencatatan": "2026-07-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1161455.0,
+          "JumlahSahamSetelahTindakan": 2850594054.0
+        },
+        {
+          "id": 82192,
+          "KodeEmiten": "DKHH",
+          "TanggalPencatatan": "2026-05-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 108678.0,
+          "JumlahSahamSetelahTindakan": 2550312624.0
+        },
+        {
+          "id": 83519,
+          "KodeEmiten": "NAIK",
+          "TanggalPencatatan": "2026-04-21T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 10007.0,
+          "JumlahSahamSetelahTindakan": 3327595561.0
+        },
+        {
+          "id": 81887,
+          "KodeEmiten": "HAJJ",
+          "TanggalPencatatan": "2026-04-08T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 31511.0,
+          "JumlahSahamSetelahTindakan": 2468527572.0
+        },
+        {
+          "id": 81523,
+          "KodeEmiten": "KING",
+          "TanggalPencatatan": "2026-02-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 76580.0,
+          "JumlahSahamSetelahTindakan": 2602852170.0
+        },
+        {
+          "id": 81513,
+          "KodeEmiten": "BAIK",
+          "TanggalPencatatan": "2026-02-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2257272.0,
+          "JumlahSahamSetelahTindakan": 1127497572.0
+        },
+        {
+          "id": 81490,
+          "KodeEmiten": "HALO",
+          "TanggalPencatatan": "2026-02-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 85.0,
+          "JumlahSahamSetelahTindakan": 6078729117.0
+        },
+        {
+          "id": 81442,
+          "KodeEmiten": "MPIX",
+          "TanggalPencatatan": "2026-02-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 379.0,
+          "JumlahSahamSetelahTindakan": 1562574308.0
+        },
+        {
+          "id": 81431,
+          "KodeEmiten": "VAST",
+          "TanggalPencatatan": "2026-02-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 7849.0,
+          "JumlahSahamSetelahTindakan": 3055737049.0
+        },
+        {
+          "id": 81370,
+          "KodeEmiten": "BANK",
+          "TanggalPencatatan": "2026-02-05T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 6000.0,
+          "JumlahSahamSetelahTindakan": 14793174908.0
+        },
+        {
+          "id": 60939,
+          "KodeEmiten": "OBAT",
+          "TanggalPencatatan": "2026-01-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 5749620.0,
+          "JumlahSahamSetelahTindakan": 680376575.0
+        },
+        {
+          "id": 60906,
+          "KodeEmiten": "ACRO",
+          "TanggalPencatatan": "2026-01-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3065.0,
+          "JumlahSahamSetelahTindakan": 3469345537.0
+        },
+        {
+          "id": 60910,
+          "KodeEmiten": "BRRC",
+          "TanggalPencatatan": "2026-01-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 15008293.0,
+          "JumlahSahamSetelahTindakan": 994603036.0
+        },
+        {
+          "id": 60724,
+          "KodeEmiten": "TRIN",
+          "TanggalPencatatan": "2026-01-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 79.0,
+          "JumlahSahamSetelahTindakan": 4551457789.0
+        },
+        {
+          "id": 60608,
+          "KodeEmiten": "BVIC",
+          "TanggalPencatatan": "2025-12-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2263889.0,
+          "JumlahSahamSetelahTindakan": 18234757054.0
+        },
+        {
+          "id": 60024,
+          "KodeEmiten": "CMNP",
+          "TanggalPencatatan": "2025-11-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8323300.0,
+          "JumlahSahamSetelahTindakan": 6696354391.0
+        },
+        {
+          "id": 59870,
+          "KodeEmiten": "MKTR",
+          "TanggalPencatatan": "2025-11-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 7231535.0,
+          "JumlahSahamSetelahTindakan": 12060428584.0
+        },
+        {
+          "id": 59759,
+          "KodeEmiten": "IATA",
+          "TanggalPencatatan": "2025-10-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 31275829981.0
+        },
+        {
+          "id": 49428,
+          "KodeEmiten": "VERN",
+          "TanggalPencatatan": "2025-10-08T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 50550.0,
+          "JumlahSahamSetelahTindakan": 4765648183.0
+        },
+        {
+          "id": 48654,
+          "KodeEmiten": "IRSX",
+          "TanggalPencatatan": "2025-08-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 57229153.0,
+          "JumlahSahamSetelahTindakan": 6195047377.0
+        },
+        {
+          "id": 48556,
+          "KodeEmiten": "AMMS",
+          "TanggalPencatatan": "2025-08-05T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8541879.0,
+          "JumlahSahamSetelahTindakan": 1235296802.0
+        },
+        {
+          "id": 48098,
+          "KodeEmiten": "ISEA",
+          "TanggalPencatatan": "2025-07-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3.0,
+          "JumlahSahamSetelahTindakan": 1390013370.0
+        },
+        {
+          "id": 47893,
+          "KodeEmiten": "MAXI",
+          "TanggalPencatatan": "2025-06-17T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4940.0,
+          "JumlahSahamSetelahTindakan": 9610099981.0
+        },
+        {
+          "id": 47845,
+          "KodeEmiten": "BATR",
+          "TanggalPencatatan": "2025-06-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1954.0,
+          "JumlahSahamSetelahTindakan": 3025037353.0
+        },
+        {
+          "id": 47571,
+          "KodeEmiten": "DOOH",
+          "TanggalPencatatan": "2025-05-15T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2498.0,
+          "JumlahSahamSetelahTindakan": 7738891036.0
+        },
+        {
+          "id": 47552,
+          "KodeEmiten": "SMIL",
+          "TanggalPencatatan": "2025-05-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 25161.0,
+          "JumlahSahamSetelahTindakan": 8751668239.0
+        },
+        {
+          "id": 47417,
+          "KodeEmiten": "WINR",
+          "TanggalPencatatan": "2025-04-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4131.0,
+          "JumlahSahamSetelahTindakan": 5235316030.0
+        },
+        {
+          "id": 47250,
+          "KodeEmiten": "ATLA",
+          "TanggalPencatatan": "2025-04-17T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2249.0,
+          "JumlahSahamSetelahTindakan": 6199577693.0
+        },
+        {
+          "id": 47201,
+          "KodeEmiten": "SICO",
+          "TanggalPencatatan": "2025-04-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 15422.0,
+          "JumlahSahamSetelahTindakan": 910077764.0
+        },
+        {
+          "id": 47145,
+          "KodeEmiten": "PIPA",
+          "TanggalPencatatan": "2025-04-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 47601.0,
+          "JumlahSahamSetelahTindakan": 3426097190.0
+        },
+        {
+          "id": 47768,
+          "KodeEmiten": "TYRE",
+          "TanggalPencatatan": "2025-03-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 69.0,
+          "JumlahSahamSetelahTindakan": 3478052588.0
+        },
+        {
+          "id": 46902,
+          "KodeEmiten": "NANO",
+          "TanggalPencatatan": "2025-03-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 67569.0,
+          "JumlahSahamSetelahTindakan": 4285440269.0
+        },
+        {
+          "id": 46872,
+          "KodeEmiten": "TRON",
+          "TanggalPencatatan": "2025-03-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 601.0,
+          "JumlahSahamSetelahTindakan": 2951328448.0
+        },
+        {
+          "id": 46897,
+          "KodeEmiten": "SAGE",
+          "TanggalPencatatan": "2025-03-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 454.0,
+          "JumlahSahamSetelahTindakan": 8033527260.0
+        },
+        {
+          "id": 46738,
+          "KodeEmiten": "FUTR",
+          "TanggalPencatatan": "2025-03-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 167395691.0,
+          "JumlahSahamSetelahTindakan": 6635551959.0
+        },
+        {
+          "id": 46492,
+          "KodeEmiten": "TOSK",
+          "TanggalPencatatan": "2025-02-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 50093.0,
+          "JumlahSahamSetelahTindakan": 4375277300.0
+        },
+        {
+          "id": 46285,
+          "KodeEmiten": "BAUT",
+          "TanggalPencatatan": "2025-01-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 640.0,
+          "JumlahSahamSetelahTindakan": 4800182969.0
+        },
+        {
+          "id": 46070,
+          "KodeEmiten": "INDO",
+          "TanggalPencatatan": "2025-01-15T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 44083704.0,
+          "JumlahSahamSetelahTindakan": 4480741638.0
+        },
+        {
+          "id": 46023,
+          "KodeEmiten": "SMLE",
+          "TanggalPencatatan": "2025-01-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 48.0,
+          "JumlahSahamSetelahTindakan": 2328153048.0
+        },
+        {
+          "id": 45954,
+          "KodeEmiten": "CBRE",
+          "TanggalPencatatan": "2025-01-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1919.0,
+          "JumlahSahamSetelahTindakan": 4538067441.0
+        },
+        {
+          "id": 45986,
+          "KodeEmiten": "CGAS",
+          "TanggalPencatatan": "2025-01-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 764.0,
+          "JumlahSahamSetelahTindakan": 1771499039.0
+        },
+        {
+          "id": 45231,
+          "KodeEmiten": "BINO",
+          "TanggalPencatatan": "2024-11-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 0.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 44978,
+          "KodeEmiten": "RGAS",
+          "TanggalPencatatan": "2024-11-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 44986,
+          "KodeEmiten": "KDTN",
+          "TanggalPencatatan": "2024-11-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 42.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34890,
+          "KodeEmiten": "UDNG",
+          "TanggalPencatatan": "2024-11-04T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 748.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34586,
+          "KodeEmiten": "LOPI",
+          "TanggalPencatatan": "2024-10-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 51.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34593,
+          "KodeEmiten": "STRK",
+          "TanggalPencatatan": "2024-10-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34599,
+          "KodeEmiten": "PTPS",
+          "TanggalPencatatan": "2024-10-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 962.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34495,
+          "KodeEmiten": "IOTF",
+          "TanggalPencatatan": "2024-10-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 185.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34052,
+          "KodeEmiten": "NSSS",
+          "TanggalPencatatan": "2024-09-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 32.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 34062,
+          "KodeEmiten": "AEGS",
+          "TanggalPencatatan": "2024-09-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 600.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 33583,
+          "KodeEmiten": "TOOL",
+          "TanggalPencatatan": "2024-08-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 23548,
+          "KodeEmiten": "MSIE",
+          "TanggalPencatatan": "2024-08-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 23534,
+          "KodeEmiten": "LMAX",
+          "TanggalPencatatan": "2024-08-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 50.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 23500,
+          "KodeEmiten": "PPRI",
+          "TanggalPencatatan": "2024-08-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 74.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 23221,
+          "KodeEmiten": "KIOS",
+          "TanggalPencatatan": "2024-07-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 17.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 23030,
+          "KodeEmiten": "WIDI",
+          "TanggalPencatatan": "2024-07-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 105.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22998,
+          "KodeEmiten": "TGUK",
+          "TanggalPencatatan": "2024-07-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 555.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22942,
+          "KodeEmiten": "SOUL",
+          "TanggalPencatatan": "2024-07-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 75.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22675,
+          "KodeEmiten": "RELF",
+          "TanggalPencatatan": "2024-06-24T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22535,
+          "KodeEmiten": "LABA",
+          "TanggalPencatatan": "2024-06-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 0.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22519,
+          "KodeEmiten": "TRUE",
+          "TanggalPencatatan": "2024-06-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22141,
+          "KodeEmiten": "JAST",
+          "TanggalPencatatan": "2024-05-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 5.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 22027,
+          "KodeEmiten": "MPXL",
+          "TanggalPencatatan": "2024-05-08T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 101.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21980,
+          "KodeEmiten": "LUCY",
+          "TanggalPencatatan": "2024-05-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 0.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21993,
+          "KodeEmiten": "JATI",
+          "TanggalPencatatan": "2024-05-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21941,
+          "KodeEmiten": "HOPE",
+          "TanggalPencatatan": "2024-05-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21836,
+          "KodeEmiten": "IBOS",
+          "TanggalPencatatan": "2024-04-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 784.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21704,
+          "KodeEmiten": "MENN",
+          "TanggalPencatatan": "2024-04-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 34.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21344,
+          "KodeEmiten": "BIKE",
+          "TanggalPencatatan": "2024-03-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 210.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 21039,
+          "KodeEmiten": "BDKR",
+          "TanggalPencatatan": "2024-03-05T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 234.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 20587,
+          "KodeEmiten": "NAYZ",
+          "TanggalPencatatan": "2024-02-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 20464,
+          "KodeEmiten": "LAJU",
+          "TanggalPencatatan": "2024-01-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 692.0,
+          "JumlahSahamSetelahTindakan": 2149942974.0
+        },
+        {
+          "id": 20169,
+          "KodeEmiten": "BMBL",
+          "TanggalPencatatan": "2024-01-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 141.0,
+          "JumlahSahamSetelahTindakan": 1030080995.0
+        },
+        {
+          "id": 20073,
+          "KodeEmiten": "ELIT",
+          "TanggalPencatatan": "2024-01-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 12200.0,
+          "JumlahSahamSetelahTindakan": 2031643057.0
+        },
+        {
+          "id": 20037,
+          "KodeEmiten": "SWID",
+          "TanggalPencatatan": "2024-01-08T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 10000.0,
+          "JumlahSahamSetelahTindakan": 5385019201.0
+        },
+        {
+          "id": 19592,
+          "KodeEmiten": "SOTS",
+          "TanggalPencatatan": "2023-12-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3100.0,
+          "JumlahSahamSetelahTindakan": 1000003979.0
+        },
+        {
+          "id": 19114,
+          "KodeEmiten": "JAYA",
+          "TanggalPencatatan": "2023-11-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 48.0,
+          "JumlahSahamSetelahTindakan": 0.0
+        },
+        {
+          "id": 19075,
+          "KodeEmiten": "BSBK",
+          "TanggalPencatatan": "2023-11-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 10820.0,
+          "JumlahSahamSetelahTindakan": 25091882375.0
+        },
+        {
+          "id": 18530,
+          "KodeEmiten": "WIRG",
+          "TanggalPencatatan": "2023-10-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 229092.0,
+          "JumlahSahamSetelahTindakan": 11938597193.0
+        },
+        {
+          "id": 18273,
+          "KodeEmiten": "ESIP",
+          "TanggalPencatatan": "2023-09-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 10766.0,
+          "JumlahSahamSetelahTindakan": 1109953847.0
+        },
+        {
+          "id": 18208,
+          "KodeEmiten": "PLAN",
+          "TanggalPencatatan": "2023-09-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3846101.0,
+          "JumlahSahamSetelahTindakan": 896709596.0
+        },
+        {
+          "id": 17912,
+          "KodeEmiten": "ENZO",
+          "TanggalPencatatan": "2023-08-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 15.0,
+          "JumlahSahamSetelahTindakan": 2162547122.0
+        },
+        {
+          "id": 17667,
+          "KodeEmiten": "KLIN",
+          "TanggalPencatatan": "2023-08-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 85.0,
+          "JumlahSahamSetelahTindakan": 1307530330.0
+        },
+        {
+          "id": 17625,
+          "KodeEmiten": "RAFI",
+          "TanggalPencatatan": "2023-08-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 897.0,
+          "JumlahSahamSetelahTindakan": 3128140475.0
+        },
+        {
+          "id": 17488,
+          "KodeEmiten": "UVCR",
+          "TanggalPencatatan": "2023-07-31T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 21901.0,
+          "JumlahSahamSetelahTindakan": 2000144838.0
+        },
+        {
+          "id": 17503,
+          "KodeEmiten": "KRYA",
+          "TanggalPencatatan": "2023-07-31T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 186073.0,
+          "JumlahSahamSetelahTindakan": 1663943474.0
+        },
+        {
+          "id": 17205,
+          "KodeEmiten": "NICL",
+          "TanggalPencatatan": "2023-07-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 543103764.0,
+          "JumlahSahamSetelahTindakan": 10635644907.0
+        },
+        {
+          "id": 17212,
+          "KodeEmiten": "ESTA",
+          "TanggalPencatatan": "2023-07-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 15216379.0,
+          "JumlahSahamSetelahTindakan": 2425354179.0
+        },
+        {
+          "id": 17147,
+          "KodeEmiten": "CHEM",
+          "TanggalPencatatan": "2023-07-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 50.0,
+          "JumlahSahamSetelahTindakan": 1700014594.0
+        },
+        {
+          "id": 16971,
+          "KodeEmiten": "TAMA",
+          "TanggalPencatatan": "2023-06-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 80.0,
+          "JumlahSahamSetelahTindakan": 1200000696.0
+        },
+        {
+          "id": 16736,
+          "KodeEmiten": "OLIV",
+          "TanggalPencatatan": "2023-05-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 300.0,
+          "JumlahSahamSetelahTindakan": 1900073314.0
+        },
+        {
+          "id": 16395,
+          "KodeEmiten": "KBAG",
+          "TanggalPencatatan": "2023-04-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 712.0,
+          "JumlahSahamSetelahTindakan": 7150002603.0
+        },
+        {
+          "id": 16293,
+          "KodeEmiten": "ZYRX",
+          "TanggalPencatatan": "2023-04-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 31.0,
+          "JumlahSahamSetelahTindakan": 1333334556.0
+        },
+        {
+          "id": 16759,
+          "KodeEmiten": "FIMP",
+          "TanggalPencatatan": "2023-03-15T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 20.0,
+          "JumlahSahamSetelahTindakan": 400000975.0
+        },
+        {
+          "id": 16126,
+          "KodeEmiten": "EURO",
+          "TanggalPencatatan": "2023-03-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 27770860.0,
+          "JumlahSahamSetelahTindakan": 2548826428.0
+        },
+        {
+          "id": 16135,
+          "KodeEmiten": "BESS",
+          "TanggalPencatatan": "2023-03-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2534270.0,
+          "JumlahSahamSetelahTindakan": 3440455528.0
+        },
+        {
+          "id": 15938,
+          "KodeEmiten": "NTBK",
+          "TanggalPencatatan": "2023-02-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 20708.0,
+          "JumlahSahamSetelahTindakan": 2700064877.0
+        },
+        {
+          "id": 15802,
+          "KodeEmiten": "DADA",
+          "TanggalPencatatan": "2023-02-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 141.0,
+          "JumlahSahamSetelahTindakan": 7431530800.0
+        },
+        {
+          "id": 15593,
+          "KodeEmiten": "PURA",
+          "TanggalPencatatan": "2023-01-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 142652319.0,
+          "JumlahSahamSetelahTindakan": 6301930902.0
+        },
+        {
+          "id": 15429,
+          "KodeEmiten": "SEMA",
+          "TanggalPencatatan": "2023-01-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 35100.0,
+          "JumlahSahamSetelahTindakan": 1347258842.0
+        },
+        {
+          "id": 15271,
+          "KodeEmiten": "MASB",
+          "TanggalPencatatan": "2023-01-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 362801.0,
+          "JumlahSahamSetelahTindakan": 1387737233.0
+        },
+        {
+          "id": 14953,
+          "KodeEmiten": "DWGL",
+          "TanggalPencatatan": "2022-12-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1114200.0,
+          "JumlahSahamSetelahTindakan": 9252820991.0
+        },
+        {
+          "id": 14960,
+          "KodeEmiten": "OBMD",
+          "TanggalPencatatan": "2022-12-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3854157.0,
+          "JumlahSahamSetelahTindakan": 805992931.0
+        },
+        {
+          "id": 14731,
+          "KodeEmiten": "TRIS",
+          "TanggalPencatatan": "2022-11-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 16.0,
+          "JumlahSahamSetelahTindakan": 3141443831.0
+        },
+        {
+          "id": 14432,
+          "KodeEmiten": "KUAS",
+          "TanggalPencatatan": "2022-10-28T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 232214.0,
+          "JumlahSahamSetelahTindakan": 1292808150.0
+        },
+        {
+          "id": 14340,
+          "KodeEmiten": "ITMA",
+          "TanggalPencatatan": "2022-10-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 128138965.0,
+          "JumlahSahamSetelahTindakan": 999053167.0
+        },
+        {
+          "id": 14181,
+          "KodeEmiten": "BAPI",
+          "TanggalPencatatan": "2022-09-22T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 44698.0,
+          "JumlahSahamSetelahTindakan": 5591980103.0
+        },
+        {
+          "id": 14095,
+          "KodeEmiten": "OILS",
+          "TanggalPencatatan": "2022-09-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 6047.0,
+          "JumlahSahamSetelahTindakan": 454056563.0
+        },
+        {
+          "id": 14096,
+          "KodeEmiten": "SBMA",
+          "TanggalPencatatan": "2022-09-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 249024.0,
+          "JumlahSahamSetelahTindakan": 929926282.0
+        },
+        {
+          "id": 13692,
+          "KodeEmiten": "PPGL",
+          "TanggalPencatatan": "2022-07-22T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2150000.0,
+          "JumlahSahamSetelahTindakan": 771178020.0
+        },
+        {
+          "id": 13637,
+          "KodeEmiten": "SMKL",
+          "TanggalPencatatan": "2022-07-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1017958.0,
+          "JumlahSahamSetelahTindakan": 3418085290.0
+        },
+        {
+          "id": 13629,
+          "KodeEmiten": "EAST",
+          "TanggalPencatatan": "2022-07-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 37501.0,
+          "JumlahSahamSetelahTindakan": 4126405336.0
+        },
+        {
+          "id": 11641,
+          "KodeEmiten": "LFLO",
+          "TanggalPencatatan": "2022-04-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 192350.0,
+          "JumlahSahamSetelahTindakan": 1303534163.0
+        },
+        {
+          "id": 11463,
+          "KodeEmiten": "CPRI",
+          "TanggalPencatatan": "2022-03-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1050.0,
+          "JumlahSahamSetelahTindakan": 2433379958.0
+        },
+        {
+          "id": 11243,
+          "KodeEmiten": "NATO",
+          "TanggalPencatatan": "2022-01-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 900.0,
+          "JumlahSahamSetelahTindakan": 8001111504.0
+        },
+        {
+          "id": 10984,
+          "KodeEmiten": "URBN",
+          "TanggalPencatatan": "2021-12-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1.0,
+          "JumlahSahamSetelahTindakan": 3232122640.0
+        },
+        {
+          "id": 10749,
+          "KodeEmiten": "DEAL",
+          "TanggalPencatatan": "2021-11-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 7155200.0,
+          "JumlahSahamSetelahTindakan": 1146170959.0
+        },
+        {
+          "id": 10197,
+          "KodeEmiten": "CASA",
+          "TanggalPencatatan": "2021-07-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8767.0,
+          "JumlahSahamSetelahTindakan": 54476269803.0
+        },
+        {
+          "id": 10165,
+          "KodeEmiten": "SOFA",
+          "TanggalPencatatan": "2021-07-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3440749.0,
+          "JumlahSahamSetelahTindakan": 1653574499.0
+        },
+        {
+          "id": 10149,
+          "KodeEmiten": "IPTV",
+          "TanggalPencatatan": "2021-07-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 17548575.0,
+          "JumlahSahamSetelahTindakan": 42197950841.0
+        },
+        {
+          "id": 9962,
+          "KodeEmiten": "BRPT",
+          "TanggalPencatatan": "2021-06-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 17538645.0,
+          "JumlahSahamSetelahTindakan": 93747218044.0
+        },
+        {
+          "id": 9919,
+          "KodeEmiten": "PRIM",
+          "TanggalPencatatan": "2021-05-24T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2100.0,
+          "JumlahSahamSetelahTindakan": 3393434905.0
+        },
+        {
+          "id": 9902,
+          "KodeEmiten": "POSA",
+          "TanggalPencatatan": "2021-05-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 8388870206.0
+        },
+        {
+          "id": 9847,
+          "KodeEmiten": "DFAM",
+          "TanggalPencatatan": "2021-04-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1300.0,
+          "JumlahSahamSetelahTindakan": 1899852850.0
+        },
+        {
+          "id": 9811,
+          "KodeEmiten": "BBSS",
+          "TanggalPencatatan": "2021-04-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 11000.0,
+          "JumlahSahamSetelahTindakan": 4800016020.0
+        },
+        {
+          "id": 9798,
+          "KodeEmiten": "PURE",
+          "TanggalPencatatan": "2021-04-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 7217200.0,
+          "JumlahSahamSetelahTindakan": 1375181505.0
+        },
+        {
+          "id": 9755,
+          "KodeEmiten": "KOTA",
+          "TanggalPencatatan": "2021-03-31T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2400.0,
+          "JumlahSahamSetelahTindakan": 10546185701.0
+        },
+        {
+          "id": 9762,
+          "KodeEmiten": "HELI",
+          "TanggalPencatatan": "2021-03-31T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 12623121.0,
+          "JumlahSahamSetelahTindakan": 832862387.0
+        },
+        {
+          "id": 9617,
+          "KodeEmiten": "CITY",
+          "TanggalPencatatan": "2021-02-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 6000.0,
+          "JumlahSahamSetelahTindakan": 5404710955.0
+        },
+        {
+          "id": 9595,
+          "KodeEmiten": "AYLS",
+          "TanggalPencatatan": "2021-02-15T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 30.0,
+          "JumlahSahamSetelahTindakan": 853423236.0
+        },
+        {
+          "id": 9428,
+          "KodeEmiten": "MEDC",
+          "TanggalPencatatan": "2020-12-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 73223801.0,
+          "JumlahSahamSetelahTindakan": 25136231252.0
+        },
+        {
+          "id": 9431,
+          "KodeEmiten": "REAL",
+          "TanggalPencatatan": "2020-12-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 626.0,
+          "JumlahSahamSetelahTindakan": 6633610151.0
+        },
+        {
+          "id": 9433,
+          "KodeEmiten": "TRAM",
+          "TanggalPencatatan": "2020-12-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2214.0,
+          "JumlahSahamSetelahTindakan": 49643627934.0
+        },
+        {
+          "id": 9269,
+          "KodeEmiten": "CAKK",
+          "TanggalPencatatan": "2020-11-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13.0,
+          "JumlahSahamSetelahTindakan": 1203300219.0
+        },
+        {
+          "id": 9170,
+          "KodeEmiten": "NZIA",
+          "TanggalPencatatan": "2020-09-28T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1700.0,
+          "JumlahSahamSetelahTindakan": 2197540705.0
+        },
+        {
+          "id": 8948,
+          "KodeEmiten": "NUSA",
+          "TanggalPencatatan": "2020-07-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 33.0,
+          "JumlahSahamSetelahTindakan": 7700000148.0
+        },
+        {
+          "id": 8894,
+          "KodeEmiten": "SFAN",
+          "TanggalPencatatan": "2020-06-24T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 12000.0,
+          "JumlahSahamSetelahTindakan": 1359934021.0
+        },
+        {
+          "id": 8864,
+          "KodeEmiten": "INTA",
+          "TanggalPencatatan": "2020-06-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3729400.0,
+          "JumlahSahamSetelahTindakan": 3343935022.0
+        },
+        {
+          "id": 8771,
+          "KodeEmiten": "MTPS",
+          "TanggalPencatatan": "2020-04-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 9800.0,
+          "JumlahSahamSetelahTindakan": 2084850829.0
+        },
+        {
+          "id": 8685,
+          "KodeEmiten": "POOL",
+          "TanggalPencatatan": "2020-03-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 2341366264.0
+        },
+        {
+          "id": 8493,
+          "KodeEmiten": "FIRE",
+          "TanggalPencatatan": "2020-01-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 233.0,
+          "JumlahSahamSetelahTindakan": 1475363179.0
+        },
+        {
+          "id": 8471,
+          "KodeEmiten": "BOGA",
+          "TanggalPencatatan": "2019-12-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 6800.0,
+          "JumlahSahamSetelahTindakan": 3803526210.0
+        },
+        {
+          "id": 8300,
+          "KodeEmiten": "APIC",
+          "TanggalPencatatan": "2019-10-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 9200.0,
+          "JumlahSahamSetelahTindakan": 11766313488.0
+        },
+        {
+          "id": 7831,
+          "KodeEmiten": "NASA",
+          "TanggalPencatatan": "2019-03-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 13600.0,
+          "JumlahSahamSetelahTindakan": 11004929322.0
+        },
+        {
+          "id": 6870,
+          "KodeEmiten": "HOTL",
+          "TanggalPencatatan": "2017-12-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100.0,
+          "JumlahSahamSetelahTindakan": 3550001452.0
+        },
+        {
+          "id": 6537,
+          "KodeEmiten": "ALTO",
+          "TanggalPencatatan": "2017-07-17T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 349665.0,
+          "JumlahSahamSetelahTindakan": 2191870558.0
+        },
+        {
+          "id": 13064,
+          "KodeEmiten": "BALI",
+          "TanggalPencatatan": "2015-09-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100000.0,
+          "JumlahSahamSetelahTindakan": 3481532500.0
+        },
+        {
+          "id": 13172,
+          "KodeEmiten": "SMRU",
+          "TanggalPencatatan": "2015-06-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 199.0,
+          "JumlahSahamSetelahTindakan": 12498285378.0
+        },
+        {
+          "id": 13173,
+          "KodeEmiten": "PNBS",
+          "TanggalPencatatan": "2015-06-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4206200.0,
+          "JumlahSahamSetelahTindakan": 9739424200.0
+        },
+        {
+          "id": 13171,
+          "KodeEmiten": "ASMI",
+          "TanggalPencatatan": "2015-06-09T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 11400.0,
+          "JumlahSahamSetelahTindakan": 1408645700.0
+        },
+        {
+          "id": 12963,
+          "KodeEmiten": "NRCA",
+          "TanggalPencatatan": "2015-03-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2350000.0,
+          "JumlahSahamSetelahTindakan": 2496257846.0
+        },
+        {
+          "id": 12946,
+          "KodeEmiten": "MCOR",
+          "TanggalPencatatan": "2015-02-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1000000.0,
+          "JumlahSahamSetelahTindakan": 5857647196.0
+        },
+        {
+          "id": 12939,
+          "KodeEmiten": "TKIM",
+          "TanggalPencatatan": "2015-02-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 33.0,
+          "JumlahSahamSetelahTindakan": 2671404513.0
+        },
+        {
+          "id": 13126,
+          "KodeEmiten": "PSKT",
+          "TanggalPencatatan": "2014-12-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2800.0,
+          "JumlahSahamSetelahTindakan": 1353041500.0
+        },
+        {
+          "id": 5469,
+          "KodeEmiten": "MIRA",
+          "TanggalPencatatan": "2009-10-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 20571911.0,
+          "JumlahSahamSetelahTindakan": 3988914282.0
+        },
+        {
+          "id": 5470,
+          "KodeEmiten": "MIRA",
+          "TanggalPencatatan": "2009-10-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 437663124.0,
+          "JumlahSahamSetelahTindakan": 4426577406.0
+        },
+        {
+          "id": 5467,
+          "KodeEmiten": "MIRA",
+          "TanggalPencatatan": "2008-11-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 129651408.0,
+          "JumlahSahamSetelahTindakan": 2865651408.0
+        },
+        {
+          "id": 5778,
+          "KodeEmiten": "SMMA",
+          "TanggalPencatatan": "2008-02-18T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 118.0,
+          "JumlahSahamSetelahTindakan": 4822055533.0
+        },
+        {
+          "id": 5777,
+          "KodeEmiten": "SMMA",
+          "TanggalPencatatan": "2008-01-03T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 159664.0,
+          "JumlahSahamSetelahTindakan": 4822055415.0
+        },
+        {
+          "id": 5776,
+          "KodeEmiten": "SMMA",
+          "TanggalPencatatan": "2008-01-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 139602932.0,
+          "JumlahSahamSetelahTindakan": 4821895751.0
+        },
+        {
+          "id": 5775,
+          "KodeEmiten": "SMMA",
+          "TanggalPencatatan": "2007-12-28T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 4682292819.0,
+          "JumlahSahamSetelahTindakan": 4682292819.0
+        },
+        {
+          "id": 4324,
+          "KodeEmiten": "PNBN",
+          "TanggalPencatatan": "2007-08-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 95605219.0,
+          "JumlahSahamSetelahTindakan": 19902866185.0
+        },
+        {
+          "id": 5712,
+          "KodeEmiten": "AMAG",
+          "TanggalPencatatan": "2007-06-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 18742000.0,
+          "JumlahSahamSetelahTindakan": 1218742000.0
+        },
+        {
+          "id": 5761,
+          "KodeEmiten": "ARTA",
+          "TanggalPencatatan": "2007-06-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 15000.0,
+          "JumlahSahamSetelahTindakan": 446464000.0
+        },
+        {
+          "id": 4592,
+          "KodeEmiten": "PNLF",
+          "TanggalPencatatan": "2007-04-02T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 65997833.0,
+          "JumlahSahamSetelahTindakan": 24030217521.0
+        },
+        {
+          "id": 5760,
+          "KodeEmiten": "ARTA",
+          "TanggalPencatatan": "2007-02-12T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 11449000.0,
+          "JumlahSahamSetelahTindakan": 446449000.0
+        },
+        {
+          "id": 4714,
+          "KodeEmiten": "CNKO",
+          "TanggalPencatatan": "2007-01-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 911550572.0,
+          "JumlahSahamSetelahTindakan": 4246550572.0
+        },
+        {
+          "id": 5674,
+          "KodeEmiten": "TRIM",
+          "TanggalPencatatan": "2006-05-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2500000.0,
+          "JumlahSahamSetelahTindakan": 3655000000.0
+        },
+        {
+          "id": 5673,
+          "KodeEmiten": "TRIM",
+          "TanggalPencatatan": "2006-04-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1240000.0,
+          "JumlahSahamSetelahTindakan": 3652500000.0
+        },
+        {
+          "id": 5642,
+          "KodeEmiten": "BBLD",
+          "TanggalPencatatan": "2005-11-21T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 47866747.0,
+          "JumlahSahamSetelahTindakan": 229351247.0
+        },
+        {
+          "id": 5672,
+          "KodeEmiten": "TRIM",
+          "TanggalPencatatan": "2005-07-29T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1260000.0,
+          "JumlahSahamSetelahTindakan": 3651260000.0
+        },
+        {
+          "id": 5641,
+          "KodeEmiten": "BBLD",
+          "TanggalPencatatan": "2005-05-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 100000.0,
+          "JumlahSahamSetelahTindakan": 181484500.0
+        },
+        {
+          "id": 5640,
+          "KodeEmiten": "BBLD",
+          "TanggalPencatatan": "2005-02-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1384500.0,
+          "JumlahSahamSetelahTindakan": 181384500.0
+        },
+        {
+          "id": 4156,
+          "KodeEmiten": "CFIN",
+          "TanggalPencatatan": "2004-12-04T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 45000000.0,
+          "JumlahSahamSetelahTindakan": 1042214580.0
+        },
+        {
+          "id": 5547,
+          "KodeEmiten": "IATG",
+          "TanggalPencatatan": "2004-11-26T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 99973500.0,
+          "JumlahSahamSetelahTindakan": 899973500.0
+        },
+        {
+          "id": 4155,
+          "KodeEmiten": "CFIN",
+          "TanggalPencatatan": "2004-10-15T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 70002500.0,
+          "JumlahSahamSetelahTindakan": 997214580.0
+        },
+        {
+          "id": 6121,
+          "KodeEmiten": "TIRT",
+          "TanggalPencatatan": "2004-08-05T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 94774750.0,
+          "JumlahSahamSetelahTindakan": 1011774750.0
+        },
+        {
+          "id": 6120,
+          "KodeEmiten": "TIRT",
+          "TanggalPencatatan": "2004-07-28T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 137000000.0,
+          "JumlahSahamSetelahTindakan": 917000000.0
+        },
+        {
+          "id": 5010,
+          "KodeEmiten": "LAPD",
+          "TanggalPencatatan": "2004-07-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 6398200.0,
+          "JumlahSahamSetelahTindakan": 264398200.0
+        },
+        {
+          "id": 5671,
+          "KodeEmiten": "TRIM",
+          "TanggalPencatatan": "2003-10-20T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 250000000.0,
+          "JumlahSahamSetelahTindakan": 3650000000.0
+        },
+        {
+          "id": 4590,
+          "KodeEmiten": "PNLF",
+          "TanggalPencatatan": "2003-09-05T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 5882536.0,
+          "JumlahSahamSetelahTindakan": 11981713012.0
+        },
+        {
+          "id": 4961,
+          "KodeEmiten": "DSFI",
+          "TanggalPencatatan": "2002-09-10T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 37987750.0,
+          "JumlahSahamSetelahTindakan": 1857135500.0
+        },
+        {
+          "id": 5095,
+          "KodeEmiten": "KARW",
+          "TanggalPencatatan": "2001-07-27T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2152700.0,
+          "JumlahSahamSetelahTindakan": 587152700.0
+        },
+        {
+          "id": 4513,
+          "KodeEmiten": "INKP",
+          "TanggalPencatatan": "2001-04-30T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 468300302.0,
+          "JumlahSahamSetelahTindakan": 5466649816.0
+        },
+        {
+          "id": 4958,
+          "KodeEmiten": "DSFI",
+          "TanggalPencatatan": "2001-01-22T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3116000.0,
+          "JumlahSahamSetelahTindakan": 178116000.0
+        },
+        {
+          "id": 3987,
+          "KodeEmiten": "BASS",
+          "TanggalPencatatan": "2000-10-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8234900.0,
+          "JumlahSahamSetelahTindakan": 326335200.0
+        },
+        {
+          "id": 3988,
+          "KodeEmiten": "BASS",
+          "TanggalPencatatan": "2000-10-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 123745000.0,
+          "JumlahSahamSetelahTindakan": 450080200.0
+        },
+        {
+          "id": 5754,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "2000-08-14T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 1506.0,
+          "JumlahSahamSetelahTindakan": 1950708411.0
+        },
+        {
+          "id": 4587,
+          "KodeEmiten": "PNLF",
+          "TanggalPencatatan": "1999-11-11T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 28000000.0,
+          "JumlahSahamSetelahTindakan": 1447991514.0
+        },
+        {
+          "id": 5753,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1999-07-06T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 2367.0,
+          "JumlahSahamSetelahTindakan": 1950706905.0
+        },
+        {
+          "id": 4318,
+          "KodeEmiten": "PNBN",
+          "TanggalPencatatan": "1999-06-16T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 95252460.0,
+          "JumlahSahamSetelahTindakan": 1708045717.0
+        },
+        {
+          "id": 5751,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1999-05-25T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3334.0,
+          "JumlahSahamSetelahTindakan": 1450608633.0
+        },
+        {
+          "id": 4316,
+          "KodeEmiten": "PNBN",
+          "TanggalPencatatan": "1999-05-24T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 52511926.0,
+          "JumlahSahamSetelahTindakan": 1632793257.0
+        },
+        {
+          "id": 5749,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1997-08-19T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 24701.0,
+          "JumlahSahamSetelahTindakan": 1244609009.0
+        },
+        {
+          "id": 5748,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1997-08-13T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 51834.0,
+          "JumlahSahamSetelahTindakan": 1244584308.0
+        },
+        {
+          "id": 5747,
+          "KodeEmiten": "PNIN",
+          "TanggalPencatatan": "1997-07-23T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 8834.0,
+          "JumlahSahamSetelahTindakan": 1244532474.0
+        }
+      ]
     },
     "gabungUsaha": {
       "count": 10,
@@ -10132,20 +12053,20 @@
           "JumlahSahamSetelahTindakan": 4600000.0
         },
         {
-          "id": 5498,
-          "KodeEmiten": "PTRA",
-          "TanggalPencatatan": "1994-03-28T00:00:00",
-          "JenisTindakan": "Company Listing",
-          "JumlahSaham": 225000000.0,
-          "JumlahSahamSetelahTindakan": 315000000.0
-        },
-        {
           "id": 5767,
           "KodeEmiten": "LPPS",
           "TanggalPencatatan": "1994-03-28T00:00:00",
           "JenisTindakan": "Company Listing",
           "JumlahSaham": 14500000.0,
           "JumlahSahamSetelahTindakan": 28000000.0
+        },
+        {
+          "id": 5498,
+          "KodeEmiten": "PTRA",
+          "TanggalPencatatan": "1994-03-28T00:00:00",
+          "JenisTindakan": "Company Listing",
+          "JumlahSaham": 225000000.0,
+          "JumlahSahamSetelahTindakan": 315000000.0
         },
         {
           "id": 5206,
@@ -10492,20 +12413,20 @@
           "JumlahSahamSetelahTindakan": 100000000.0
         },
         {
-          "id": 5347,
-          "KodeEmiten": "GGRM",
-          "TanggalPencatatan": "1990-08-27T00:00:00",
-          "JenisTindakan": "Company Listing",
-          "JumlahSaham": 38396600.0,
-          "JumlahSahamSetelahTindakan": 96204400.0
-        },
-        {
           "id": 5615,
           "KodeEmiten": "LPBN",
           "TanggalPencatatan": "1990-08-27T00:00:00",
           "JenisTindakan": "Company Listing",
           "JumlahSaham": 5000000.0,
           "JumlahSahamSetelahTindakan": 19735000.0
+        },
+        {
+          "id": 5347,
+          "KodeEmiten": "GGRM",
+          "TanggalPencatatan": "1990-08-27T00:00:00",
+          "JenisTindakan": "Company Listing",
+          "JumlahSaham": 38396600.0,
+          "JumlahSahamSetelahTindakan": 96204400.0
         },
         {
           "id": 4821,
