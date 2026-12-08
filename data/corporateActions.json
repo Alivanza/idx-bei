@@ -1,5 +1,5 @@
 {
-  "totalRecordsAllTypes": 1595,
+  "totalRecordsAllTypes": 1597,
   "categories": {
     "tanpaHmetd": {
       "count": 78,
@@ -8830,7 +8830,7 @@
       ]
     },
     "waran": {
-      "count": 237,
+      "count": 239,
       "data": [
         {
           "id": 83676,
@@ -8855,6 +8855,22 @@
           "JenisTindakan": "Waran",
           "JumlahSaham": 4020384719.0,
           "JumlahSahamSetelahTindakan": 4020384719.0
+        },
+        {
+          "id": 83679,
+          "KodeEmiten": "MANG",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 3812611774.0,
+          "JumlahSahamSetelahTindakan": 3812611774.0
+        },
+        {
+          "id": 83680,
+          "KodeEmiten": "INET",
+          "TanggalPencatatan": "2026-12-07T00:00:00",
+          "JenisTindakan": "Waran",
+          "JumlahSaham": 22378508593.0,
+          "JumlahSahamSetelahTindakan": 22378508593.0
         },
         {
           "id": 83669,
